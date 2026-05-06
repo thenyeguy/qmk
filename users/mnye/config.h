@@ -2,6 +2,11 @@
 
 #include "rows.h"
 
+// Configure mod-tap
+#define CHORDAL_HOLD
+#define PERMISSIVE_HOLD
+#define SPECULATIVE_HOLD
+
 // Configure combos.
 #define COMBO_TERM 25
 
