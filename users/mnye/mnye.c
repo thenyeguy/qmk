@@ -27,6 +27,7 @@ bool get_chordal_hold(uint16_t tap_hold_keycode, keyrecord_t* tap_hold_record,
                 case KC_W: return true;
                 default: break;
             }
+            break;
         }
         case LCTL_T(KC_R): {
             switch (other_keycode) {
@@ -34,6 +35,7 @@ bool get_chordal_hold(uint16_t tap_hold_keycode, keyrecord_t* tap_hold_record,
                 case KC_D: return true;
                 default: break;
             }
+            break;
         }
         default: break;
     }
